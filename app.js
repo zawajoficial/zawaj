@@ -548,6 +548,10 @@ class Component extends DCLogic {
       this._payInit = true;
       try {
         const q = new URLSearchParams(window.location.search);
+        /* link direto para uma linha da coleção: ?linha=fitness (ou #linha-fitness) */
+        const hm = String(window.location.hash || '').match(/^#linha-([\w-]+)/);
+        const linha = q.get('linha') || (hm ? hm[1] : '');
+        if (linha && CATS.some((c) => c.id === linha)) setTimeout(() => set({ cat: linha, catOpen: true }), 0);
         const nsu = q.get('order_nsu');
         if (nsu && /^ZWJ-/.test(nsu)) {
           const ret = { nsu: nsu, tnsu: q.get('transaction_nsu') || '', slug: q.get('slug') || '', receipt: q.get('receipt_url') || '', method: q.get('capture_method') || '' };
@@ -944,7 +948,7 @@ class Component extends DCLogic {
     const goAut = scrollToId('colecao');
     const goCart = scrollToId('carrinho');
     const goCartFromCat = (e) => { if (e && e.preventDefault) e.preventDefault(); set({ catOpen: false }); setTimeout(() => goCart(), 60); };
-    const closeCat = () => { set({ catOpen: false }); setTimeout(() => { try { const el = document.getElementById('colecao'); if (el) el.scrollIntoView({ block: 'start' }); } catch (err) { /* nada */ } }, 30); };
+    const closeCat = () => { set({ catOpen: false }); try { if (/[?&]linha=|#linha-/.test(window.location.search + window.location.hash)) window.history.replaceState(null, '', window.location.pathname); } catch (err) { /* nada */ } setTimeout(() => { try { const el = document.getElementById('colecao'); if (el) el.scrollIntoView({ block: 'start' }); } catch (err) { /* nada */ } }, 30); };
     const catKey = (e) => { if (e.key === 'Escape') { e.preventDefault(); closeCat(); } };
     const goDuv = scrollToId('duvidas');
     const goComo = scrollToId('como-funciona');
