@@ -288,6 +288,90 @@ class Component extends DCLogic {
         png: true,
         sizes: ['PP', 'P', 'M', 'G', 'GG'],
         imgFront: 'img/9baf9125e8d2b5af861460af52d6593d.webp'
+      },
+      {
+        id: 'zawaj-fitness-marinho',
+        cat: 'fitness',
+        nome: 'Camiseta Zawaj Fitness · Azul-marinho',
+        modelo: 'Camiseta de treino em poliamida 100%',
+        cor: 'Azul-marinho',
+        desc: 'Camiseta de treino em poliamida 100%, na cor azul-marinho, com o logo Z da Zawaj em azul-escuro, tom sobre tom no peito. Tamanhos do PP ao GG.',
+        preco: 38.9,
+        png: true,
+        sizes: ['PP', 'P', 'M', 'G', 'GG'],
+        imgFront: 'img/525b854a97e92bd1be4ef2a1637cde34.webp'
+      },
+      {
+        id: 'zawaj-fitness-royal',
+        cat: 'fitness',
+        nome: 'Camiseta Zawaj Fitness · Azul royal',
+        modelo: 'Camiseta de treino em poliamida 100%',
+        cor: 'Azul royal',
+        desc: 'Camiseta de treino em poliamida 100%, na cor azul royal, com o logo Z da Zawaj em azul-claro no peito. Tamanhos do PP ao GG.',
+        preco: 38.9,
+        png: true,
+        sizes: ['PP', 'P', 'M', 'G', 'GG'],
+        imgFront: 'img/fcde68c07eaf05dab6b3185161e45564.webp'
+      },
+      {
+        id: 'zawaj-fitness-preto',
+        cat: 'fitness',
+        nome: 'Camiseta Zawaj Fitness · Preto',
+        modelo: 'Camiseta de treino em poliamida 100%',
+        cor: 'Preto',
+        desc: 'Camiseta de treino em poliamida 100%, na cor preta, com o logo Z da Zawaj em preto, tom sobre tom no peito. Tamanhos do PP ao GG.',
+        preco: 38.9,
+        png: true,
+        sizes: ['PP', 'P', 'M', 'G', 'GG'],
+        imgFront: 'img/f37cafeabe5c1e77547e4f2eefb1d5f9.webp'
+      },
+      {
+        id: 'zawaj-fitness-roxo',
+        cat: 'fitness',
+        nome: 'Camiseta Zawaj Fitness · Roxo',
+        modelo: 'Camiseta de treino em poliamida 100%',
+        cor: 'Roxo',
+        desc: 'Camiseta de treino em poliamida 100%, na cor roxa, com o logo Z da Zawaj em lilás no peito. Tamanhos do PP ao GG.',
+        preco: 38.9,
+        png: true,
+        sizes: ['PP', 'P', 'M', 'G', 'GG'],
+        imgFront: 'img/2e7e3ef6953ecfd25a8d308a4cb1ec7f.webp'
+      },
+      {
+        id: 'zawaj-fitness-branco',
+        cat: 'fitness',
+        nome: 'Camiseta Zawaj Fitness · Branco',
+        modelo: 'Camiseta de treino em poliamida 100%',
+        cor: 'Branco',
+        desc: 'Camiseta de treino em poliamida 100%, na cor branca, com o logo Z da Zawaj em branco, tom sobre tom no peito. Tamanhos do PP ao GG.',
+        preco: 38.9,
+        png: true,
+        sizes: ['PP', 'P', 'M', 'G', 'GG'],
+        imgFront: 'img/fc30c617f06d309a3bc850b929f206d4.webp'
+      },
+      {
+        id: 'zawaj-fitness-vermelho',
+        cat: 'fitness',
+        nome: 'Camiseta Zawaj Fitness · Vermelho',
+        modelo: 'Camiseta de treino em poliamida 100%',
+        cor: 'Vermelho',
+        desc: 'Camiseta de treino em poliamida 100%, na cor vermelha, com o logo Z da Zawaj em vermelho, tom sobre tom no peito. Tamanhos do PP ao GG.',
+        preco: 38.9,
+        png: true,
+        sizes: ['PP', 'P', 'M', 'G', 'GG'],
+        imgFront: 'img/d9481c1397610300ba5cd5581bcaa7c6.webp'
+      },
+      {
+        id: 'zawaj-fitness-pink',
+        cat: 'fitness',
+        nome: 'Camiseta Zawaj Fitness · Pink',
+        modelo: 'Camiseta de treino em poliamida 100%',
+        cor: 'Pink',
+        desc: 'Camiseta de treino em poliamida 100%, na cor pink, com o logo Z da Zawaj em rosa-claro no peito. Tamanhos do PP ao GG.',
+        preco: 38.9,
+        png: true,
+        sizes: ['PP', 'P', 'M', 'G', 'GG'],
+        imgFront: 'img/04d997f9511eee79a6b9e40648839dfb.webp'
       }
     ];
     const SIZES = ['P', 'M', 'G', 'GG'];
